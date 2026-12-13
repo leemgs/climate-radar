@@ -11,6 +11,7 @@
 | [`submission/main_revised.pdf`](./submission/main_revised.pdf) | Manuscript (10 pages, incl. references; THMS regular-paper limit) |
 | [`submission/cover_letter_en.pdf`](./submission/cover_letter_en.pdf) | Cover letter (references the decision letter) |
 | [`submission/response_to_reviewers.pdf`](./submission/response_to_reviewers.pdf) | Point-by-point response to the AE and reviewers |
+| [`submission/THMS_source.zip`](./submission/THMS_source.zip) | LaTeX source (only if the system asks for source files; compiles standalone to 10 pages) |
 | [`submission/main_diff.pdf`](./submission/main_diff.pdf) | Marked-up comparison with the previous submission (supplementary) |
 | [`submission/supplementary_material.pdf`](./submission/supplementary_material.pdf) | Optional supplementary material (interface spec, scenarios, training, questionnaires, prototype configuration from the author's documentation; S8 adds materials re-created from backup, labelled as post hoc reconstruction) |
 
